@@ -1,0 +1,17 @@
+{
+ "name": "Ryan Tennant's Track Challenge",
+ "short_name": "Track Challenge",
+ "start_url": "./",
+ "display": "fullscreen",
+ "background_color": "#0a1038",
+ "theme_color": "#0a1038",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "orientation": "landscape"
+}
